@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+.notVisible{
+  background-color: rgb(216, 216, 216);
+  padding: 8px 20px ;
+  border-radius : 8px;
+  color: rgb(104, 103, 103);
+  font-weight: 600;
+  font-size: 16px;
+} 
